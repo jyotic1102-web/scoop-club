@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scoop Club | Ice cream menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Scoop Club</h1>
+    <p>Welcome! Pick a flavour.</p>
+    <p class="description">We make fresh ice cream every morning.</p>
+    <ul class="flavours" aria-label="Ice cream flavours">
+      <li><label><input type="radio" name="scoop">Vanilla</label></li>
+      <li><label><input type="radio" name="scoop" checked>Strawberry</label></li>
+      <li><label><input type="radio" name="scoop">Chocolate</label></li>
+      <li><label><input type="radio" name="scoop">Mango</label></li>
+    </ul>
+    <button popovertarget="demo">Order a scoop</button>
+    <section id="demo" popover>
+      <h2>Thanks for visiting Scoop Club!</h2>
+      <p>This is a demo menu. No order was sent.</p>
+      <button popovertarget="demo" popovertargetaction="hide">Back to menu</button>
+    </section>
+  </main>
+</body>
+</html>
+
