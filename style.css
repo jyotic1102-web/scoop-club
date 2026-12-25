@@ -1,0 +1,27 @@
+body { margin:0; display:grid; place-items:center; min-height:100vh; background:#ffe0e6; color:#482136; font:20px Arial }
+main { width:min(440px,80vw); padding:32px 0 }
+h1 { font:bold clamp(42px,12vw,70px) Georgia; letter-spacing:-3px; margin:0 }
+p { margin:12px 0; line-height:1.35 }
+h1 + p { color:#a41552; font-weight:bold }
+.description::first-letter { font:bold 1.6em Georgia; color:#a41552 }
+.flavours { list-style:none; padding:0; margin:25px 0 }
+.flavours > li { padding:16px; background:white; margin:6px 0; border-radius:12px; font-weight:bold }
+.flavours > li:nth-child(2) { background:#ffdb77 }
+.flavours > li:nth-child(2)::after { content:"Today’s Special"; float:right; font:italic bold 0.85em Georgia }
+.flavours > li:hover { background:#aee9db }
+button { background:#a41552; color:white; border:none; padding:16px 30px; border-radius:40px; font:bold 20px Arial; cursor:pointer }
+button:hover, button:focus-visible { background:#155950 }
+
+@media(max-width:420px){.flavours > li:nth-child(2)::after{display:block;float:none}}
+.flavours > li { position:relative; transition:background .2s }
+label { display:block; cursor:pointer; padding:16px; margin:-16px }
+input { accent-color:#a41552; margin-right:12px }
+.flavours > li:nth-child(2)::after { position:absolute; top:17px; right:14px; pointer-events:none }
+.flavours > li:has(:checked) { outline:3px solid #a41552 }
+button { transition:background .2s }
+[popover] { background:#fff7ef; color:#482136; border:none; border-radius:20px; padding:28px; max-width:75vw }
+[popover]::backdrop { background:#48213688 }
+@media(max-width:480px){
+  .flavours > li:nth-child(2)::after { position:static; display:block; float:none; margin:8px 0 0 32px }
+}
+
